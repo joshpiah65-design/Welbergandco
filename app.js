@@ -3247,12 +3247,4 @@ export function WelbergApp() {
       </footer>
     </div>
   );
-}import React from 'react';
-import ReactDOM from 'react-dom/client';
-import WelbergApp from '../app'; // adjust path if your entry file is at root: './app'
 
-ReactDOM.createRoot(document.getElementById('root')).render(
-  <React.StrictMode>
-    <WelbergApp />
-  </React.StrictMode>
-);

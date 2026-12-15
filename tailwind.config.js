@@ -1,8 +1,17 @@
 /** @type {import('tailwindcss').Config} */
 export default {
-  content: ["./index.html", "./src/**/*.{js,jsx,ts,tsx}"],
+  content: [
+    './index.html',
+    './app.js',
+  ],
   theme: {
-    extend: {}
+    extend: {
+      colors: {
+        obsidian: '#070a0f',
+        panel: '#0e141f',
+        accent: '#38bdf8',
+      },
+    },
   },
-  plugins: []
+  plugins: [],
 };
